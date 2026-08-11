@@ -1,0 +1,6 @@
+{
+  "name": "Real IQ Test",
+  "description": "An authentic, professional IQ test application measuring various cognitive abilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
